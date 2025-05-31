@@ -22,10 +22,9 @@ For the backend side, it will be also required:
 - An AWS Account
 - An OpenAI account with a valid OpenAI Key and Organization ID
 
+
 ## Requirements (Frontend)
 
 | Software | Version |
 | -------- | ------- |
 | NodeJS   | >=18    |
-
-
